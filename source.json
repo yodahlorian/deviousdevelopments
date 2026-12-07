@@ -523,12 +523,12 @@
       ],
       "versions": [
         {
-          "version": "0.2.0",
-          "buildVersion": "0.2.0",
-          "date": "2026-12-07T19:55:53+00:00",
-          "localizedDescription": "- First iPhone beta.\n- Merge two of the same item into something better, run the 7x9 board, fill customer orders and the story missions.\n- Six animated machines: Soda fountain, Diner grill, Armory bench, Suit press, Rocket garage, Robot lab.\n- Weekly event: the Static Sale. Seasonal event: the Solar Scout Jamboree, with its own camp board.\n- Cloud save: play on your phone and your PC with one save (Settings > Cloud save, email + code, no password).",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.0.ipa",
-          "size": 52759959,
+          "version": "0.2.1",
+          "buildVersion": "0.2.1",
+          "date": "2026-12-07T20:13:55+00:00",
+          "localizedDescription": "- Settings polish.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.1.ipa",
+          "size": 52763491,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.0",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.0",
-      "caption": "First iPhone beta.",
-      "date": "2026-12-07T19:55:53+00:00",
+      "title": "Merge-O-Mart 0.2.1",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.1",
+      "caption": "Settings polish.",
+      "date": "2026-12-07T20:13:55+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
