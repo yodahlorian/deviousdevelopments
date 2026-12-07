@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.3",
-      "buildVersion": "0.2.3",
-      "date": "2026-12-07T21:26:05+00:00",
-      "localizedDescription": "- Fixes the SideStore install check (the app's permission notes were blank).",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.3.ipa",
-      "size": 54201243,
+      "version": "0.2.4",
+      "buildVersion": "0.2.4",
+      "date": "2026-12-07T23:43:40+00:00",
+      "localizedDescription": "- The order cards at the top no longer flicker or disappear when you tap the board.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.4.ipa",
+      "size": 54201533,
       "minOSVersion": "14.0"
     }
   ],
