@@ -1,0 +1,51 @@
+{
+  "name": "Merge-O-Mart",
+  "bundleIdentifier": "com.deviousdevelopments.mergeomart",
+  "developerName": "Devious Developments",
+  "subtitle": "Tomorrow's Shop, Today!",
+  "localizedDescription": "A retro-future roadside rocket stop, a fast-talking salesbot named SAL, and a board full of things to merge.\n\n- Tap six animated machines for stock, merge two of the same into something better\n- 13 item chains, 12 tiers each, from fizz water to the Elixir of Tomorrow\n- Fill customer orders and outfit a frontier mystery, one story mission at a time\n- A weekly sale and seasonal events with their own boards\n- Cloud save: one save on your phone and your PC\n\nPortrait, one thumb. Beta by Devious Developments.",
+  "tintColor": "#2BA6A0",
+  "category": "games",
+  "screenshots": [
+    {
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "versions": [
+    {
+      "version": "0.2.0",
+      "buildVersion": "0.2.0",
+      "date": "2026-12-07T19:55:53+00:00",
+      "localizedDescription": "- First iPhone beta.\n- Merge two of the same item into something better, run the 7x9 board, fill customer orders and the story missions.\n- Six animated machines: Soda fountain, Diner grill, Armory bench, Suit press, Rocket garage, Robot lab.\n- Weekly event: the Static Sale. Seasonal event: the Solar Scout Jamboree, with its own camp board.\n- Cloud save: play on your phone and your PC with one save (Settings > Cloud save, email + code, no password).",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.0.ipa",
+      "size": 52759959,
+      "minOSVersion": "14.0"
+    }
+  ],
+  "appPermissions": {
+    "entitlements": [],
+    "privacy": {
+      "NSCameraUsageDescription": "",
+      "NSMicrophoneUsageDescription": "",
+      "NSPhotoLibraryUsageDescription": ""
+    }
+  },
+  "iconURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/icons/com.deviousdevelopments.mergeomart.png?v=1b76f02975"
+}
