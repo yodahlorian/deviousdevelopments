@@ -10,3 +10,4 @@ Add ONE source in AltStore or SideStore and every game appears, updating by itse
 | Geneweaver | [yodahlorian/geneweaver-beta](https://github.com/yodahlorian/geneweaver-beta) |
 | Hackfest | [yodahlorian/hackfest-beta](https://github.com/yodahlorian/hackfest-beta) |
 | Killer 2s | [yodahlorian/killer2s-beta](https://github.com/yodahlorian/killer2s-beta) |
+| Merge-O-Mart | [yodahlorian/merge-o-mart-beta](https://github.com/yodahlorian/merge-o-mart-beta) |
