@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.1",
-      "buildVersion": "0.2.1",
-      "date": "2026-12-07T20:13:55+00:00",
-      "localizedDescription": "- Settings polish.",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.1.ipa",
-      "size": 52763491,
+      "version": "0.2.2",
+      "buildVersion": "0.2.2",
+      "date": "2026-12-07T21:08:50+00:00",
+      "localizedDescription": "- New app icon and launch screen.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.2.ipa",
+      "size": 54201230,
       "minOSVersion": "14.0"
     }
   ],
@@ -47,5 +47,5 @@
       "NSPhotoLibraryUsageDescription": ""
     }
   },
-  "iconURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/icons/com.deviousdevelopments.mergeomart.png?v=1b76f02975"
+  "iconURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/icons/com.deviousdevelopments.mergeomart.png?v=909a89e883"
 }
