@@ -523,21 +523,21 @@
       ],
       "versions": [
         {
-          "version": "0.2.2",
-          "buildVersion": "0.2.2",
-          "date": "2026-12-07T21:08:50+00:00",
-          "localizedDescription": "- New app icon and launch screen.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.2.ipa",
-          "size": 54201230,
+          "version": "0.2.3",
+          "buildVersion": "0.2.3",
+          "date": "2026-12-07T21:26:05+00:00",
+          "localizedDescription": "- Fixes the SideStore install check (the app's permission notes were blank).",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.3.ipa",
+          "size": 54201243,
           "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSCameraUsageDescription": "",
-          "NSMicrophoneUsageDescription": "",
-          "NSPhotoLibraryUsageDescription": ""
+          "NSCameraUsageDescription": "Merge-O-Mart never uses the camera.",
+          "NSMicrophoneUsageDescription": "Merge-O-Mart never uses the microphone.",
+          "NSPhotoLibraryUsageDescription": "Merge-O-Mart never reads your photos."
         }
       },
       "iconURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/icons/com.deviousdevelopments.mergeomart.png?v=909a89e883"
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.2",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.2",
-      "caption": "New app icon and launch screen.",
-      "date": "2026-12-07T21:08:50+00:00",
+      "title": "Merge-O-Mart 0.2.3",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.3",
+      "caption": "Fixes the SideStore install check (the app's permission notes were blank).",
+      "date": "2026-12-07T21:26:05+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
