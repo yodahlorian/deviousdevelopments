@@ -523,12 +523,12 @@
       ],
       "versions": [
         {
-          "version": "0.2.4",
-          "buildVersion": "0.2.4",
-          "date": "2026-12-07T23:43:40+00:00",
-          "localizedDescription": "- The order cards at the top no longer flicker or disappear when you tap the board.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.4.ipa",
-          "size": 54201533,
+          "version": "0.2.5",
+          "buildVersion": "0.2.5",
+          "date": "2026-12-08T02:26:01+00:00",
+          "localizedDescription": "- The whole cast is drawn: every story character with moods, the regulars and all 40 daily customers.\n- Regulars now drop by as customers.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.5.ipa",
+          "size": 57300940,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.4",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.4",
-      "caption": "The order cards at the top no longer flicker or disappear when you tap the board.",
-      "date": "2026-12-07T23:43:40+00:00",
+      "title": "Merge-O-Mart 0.2.5",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.5",
+      "caption": "The whole cast is drawn: every story character with moods, the regulars and all 40 daily customers.",
+      "date": "2026-12-08T02:26:01+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
