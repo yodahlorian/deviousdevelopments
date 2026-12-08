@@ -523,12 +523,12 @@
       ],
       "versions": [
         {
-          "version": "0.2.6",
-          "buildVersion": "0.2.6",
-          "date": "2026-12-08T03:11:38+00:00",
-          "localizedDescription": "- SAL walks you through the shop when you start. Replay it any time from Settings.\n- Orders show green check marks on the items you already have, on the card and on the board. A ready order says TAP TO TURN IN.\n- The dock works like tabs: switch between Missions, Storage, Shop, Library and Perks without closing. X closes.\n- Bigger, centered dock buttons, with a count of everything ready to turn in.\n- Missions has Story, Orders, Dailies and Trips tabs: every customer order, three dailies a day, and side trips with a real success chance.\n- Tap energy, coins or gems to see what they do and when energy refills.\n- The Library is bigger and adds Machines (every machine, animated) and Characters (the whole cast, unlocked as you meet them).\n- Starting stock now counts as found in the Library.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.6.ipa",
-          "size": 58168845,
+          "version": "0.2.7",
+          "buildVersion": "0.2.7",
+          "date": "2026-12-08T03:23:31+00:00",
+          "localizedDescription": "- The Library only shows items you have made yourself, by merging or from a machine. Cobwebbed stock no longer counts.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.7.ipa",
+          "size": 58169305,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.6",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.6",
-      "caption": "SAL walks you through the shop when you start. Replay it any time from Settings.",
-      "date": "2026-12-08T03:11:38+00:00",
+      "title": "Merge-O-Mart 0.2.7",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.7",
+      "caption": "The Library only shows items you have made yourself, by merging or from a machine. Cobwebbed stock no longer counts.",
+      "date": "2026-12-08T03:23:31+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
