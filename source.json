@@ -57,12 +57,12 @@
       ],
       "versions": [
         {
-          "version": "0.11.60.1",
-          "buildVersion": "0.11.60.1",
-          "date": "2026-12-11T05:19:59+00:00",
-          "localizedDescription": "- The repair lesson always has something to repair. In your first week, the step that sends you to find a broken machine used to show up the night before anything broke. Now a machine breaks the moment the step appears.",
-          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.60.1.ipa",
-          "size": 53374550,
+          "version": "0.11.62.1",
+          "buildVersion": "0.11.62.1",
+          "date": "2026-12-11T22:16:13+00:00",
+          "localizedDescription": "- Closing the game is clean. Quitting could end in an error behind the scenes as the game shut down. Nothing was ever lost, and now it closes cleanly.",
+          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.62.1.ipa",
+          "size": 53375015,
           "minOSVersion": "14.0"
         }
       ],
@@ -545,10 +545,10 @@
   ],
   "news": [
     {
-      "title": "Arcadeous 0.11.60.1",
-      "identifier": "com.deviousdevelopments.arcadeous-0.11.60.1",
-      "caption": "The repair lesson always has something to repair. In your first week, the step that sends you to find a broken machine used to show up the n",
-      "date": "2026-12-11T05:19:59+00:00",
+      "title": "Arcadeous 0.11.62.1",
+      "identifier": "com.deviousdevelopments.arcadeous-0.11.62.1",
+      "caption": "Closing the game is clean. Quitting could end in an error behind the scenes as the game shut down. Nothing was ever lost, and now it closes ",
+      "date": "2026-12-11T22:16:13+00:00",
       "tintColor": "#38C8FF",
       "notify": false,
       "appID": "com.deviousdevelopments.arcadeous"
