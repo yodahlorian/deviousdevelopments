@@ -57,12 +57,12 @@
       ],
       "versions": [
         {
-          "version": "0.11.59.1",
-          "buildVersion": "0.11.59.1",
-          "date": "2026-12-11T02:25:05+00:00",
-          "localizedDescription": "- Pinball has been removed from the game. If your arcade had one, it is gone and you get back everything you paid for it (every cabinet and the licence), plus $1,000.\n- Ticket games now arrive together at level 6: three ticket machines, the redemption booth, the prize wall and restocking for both. Two more ticket machines unlock at each of levels 7, 8 and 9.\n- The prize wall hangs on the back wall by itself once it unlocks. You no longer buy or place it. If you had already bought one, you get that money back too.\n- Machines can no longer be placed in front of the prize wall. A cabinet already standing there is moved to a free spot.",
-          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.59.1.ipa",
-          "size": 53364297,
+          "version": "0.11.60.1",
+          "buildVersion": "0.11.60.1",
+          "date": "2026-12-11T05:19:59+00:00",
+          "localizedDescription": "- The repair lesson always has something to repair. In your first week, the step that sends you to find a broken machine used to show up the night before anything broke. Now a machine breaks the moment the step appears.",
+          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.60.1.ipa",
+          "size": 53374550,
           "minOSVersion": "14.0"
         }
       ],
@@ -545,10 +545,10 @@
   ],
   "news": [
     {
-      "title": "Arcadeous 0.11.59.1",
-      "identifier": "com.deviousdevelopments.arcadeous-0.11.59.1",
-      "caption": "Pinball has been removed from the game. If your arcade had one, it is gone and you get back everything you paid for it (every cabinet and th",
-      "date": "2026-12-11T02:25:05+00:00",
+      "title": "Arcadeous 0.11.60.1",
+      "identifier": "com.deviousdevelopments.arcadeous-0.11.60.1",
+      "caption": "The repair lesson always has something to repair. In your first week, the step that sends you to find a broken machine used to show up the n",
+      "date": "2026-12-11T05:19:59+00:00",
       "tintColor": "#38C8FF",
       "notify": false,
       "appID": "com.deviousdevelopments.arcadeous"
