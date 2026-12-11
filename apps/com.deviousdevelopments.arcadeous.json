@@ -41,12 +41,12 @@
   ],
   "versions": [
     {
-      "version": "0.11.58.1",
-      "buildVersion": "0.11.58.1",
-      "date": "2026-12-08T21:18:40+00:00",
-      "localizedDescription": "- Renaming your arcade on the computer no longer snaps back to Arcadeous.\n- Decor patterns you have not unlocked are greyed out and cannot be picked.\n- You use what you are looking at, not whatever happens to be nearby. A faint + marks the centre of the view.\n- Cabinets break down and jam less often, and the breakdown limit now survives saving and loading.\n- Customers queue in order, never past the line limit, and the change machine line moves much faster.\n- Customers no longer chase the change machine while you carry it.\n- Leaving a game is instant, and every customer is still where you left them.\n- Games no longer draw over the frame around their screen.\n- Store hours sit under the OPEN sign, and your next delivery counts down on screen.\n- The tutorial goes in order: a later step waits until the earlier ones are done.\n- Customers playing across the room no longer flicker their arms.\n- A used cabinet arrives in a crate outside the front door. Click it to place the machine; if it will not fit where you try, it goes back in the crate.\n- Machines can no longer be placed in front of the front door.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.58.1.ipa",
-      "size": 53408095,
+      "version": "0.11.59.1",
+      "buildVersion": "0.11.59.1",
+      "date": "2026-12-11T02:25:05+00:00",
+      "localizedDescription": "- Pinball has been removed from the game. If your arcade had one, it is gone and you get back everything you paid for it (every cabinet and the licence), plus $1,000.\n- Ticket games now arrive together at level 6: three ticket machines, the redemption booth, the prize wall and restocking for both. Two more ticket machines unlock at each of levels 7, 8 and 9.\n- The prize wall hangs on the back wall by itself once it unlocks. You no longer buy or place it. If you had already bought one, you get that money back too.\n- Machines can no longer be placed in front of the prize wall. A cabinet already standing there is moved to a free spot.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.59.1.ipa",
+      "size": 53364297,
       "minOSVersion": "14.0"
     }
   ],
