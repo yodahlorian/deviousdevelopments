@@ -57,12 +57,12 @@
       ],
       "versions": [
         {
-          "version": "0.11.68.1",
-          "buildVersion": "0.11.68.1",
-          "date": "2026-12-14T04:43:58+00:00",
-          "localizedDescription": "- Customers no longer give up at the change machine. After a day or two, customers would walk to the change machine, get a red thumbs down and walk out, even with the machine full and working, until you reloaded. Returning customers were carrying a timer over from the day before, so after getting change they could not pick a game. Every new day now starts them fresh.\n- The cash collector works quietly. Emptying machines no longer pops a message in the middle of the screen every time. The day log now shows one line for the day: how many boxes your collector emptied and how much they collected.\n- The end-of-day screen fits on screen. On a busy night (rent due, a level up, several unlocks) the summary ran off the bottom. It now scrolls, and the Start the next day button always stays in view.\n- No more flicker at the front door. The floor laid for the neighbouring shops' window displays ran under your doorway at exactly your floor's height, so the two flashed against each other. The door glass also sat exactly on its frame. Both fixed.",
-          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.68.1.ipa",
-          "size": 53390510,
+          "version": "0.11.72.1",
+          "buildVersion": "0.11.72.1",
+          "date": "2026-12-15T15:19:15+00:00",
+          "localizedDescription": "- Customers play again. If two of your machines were clipping into each other, customers could gather in corners and groups and stop playing, and a whole day could earn nothing.\n- Machines can no longer clip into each other. Placement now checks each machine's real shape, so two machines set corner to corner or at different angles can no longer cut into each other. The spot shows red with \"it would clip into ...\".\n- Your save is repaired. The first time you load after this update, any machine already clipping into another is moved to a clear spot. Machines that are only close together stay where they are.",
+          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.72.1.ipa",
+          "size": 53395129,
           "minOSVersion": "14.0"
         }
       ],
@@ -545,10 +545,10 @@
   ],
   "news": [
     {
-      "title": "Arcadeous 0.11.68.1",
-      "identifier": "com.deviousdevelopments.arcadeous-0.11.68.1",
-      "caption": "Customers no longer give up at the change machine. After a day or two, customers would walk to the change machine, get a red thumbs down and",
-      "date": "2026-12-14T04:43:58+00:00",
+      "title": "Arcadeous 0.11.72.1",
+      "identifier": "com.deviousdevelopments.arcadeous-0.11.72.1",
+      "caption": "Customers play again. If two of your machines were clipping into each other, customers could gather in corners and groups and stop playing, ",
+      "date": "2026-12-15T15:19:15+00:00",
       "tintColor": "#38C8FF",
       "notify": false,
       "appID": "com.deviousdevelopments.arcadeous"
