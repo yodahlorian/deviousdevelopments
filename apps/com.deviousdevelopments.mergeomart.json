@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.15",
-      "buildVersion": "0.2.15",
-      "date": "2026-12-16T21:27:10+00:00",
-      "localizedDescription": "- HOURGLASSES: any two merge into one holding their total time. Drag it onto a machine to fill that machine to the brim; whatever is left stays in the hourglass. Merged hourglasses get their own time-bank look. Prize hourglasses are smaller to match the 1-minute charges.\n- NEW TOOLS: the ATOMIC BOOSTER lifts an item one tier, the ATOM SPLITTER splits an item into two of the tier below. Find them in crates or buy them in the shop.\n- Every machine type has its own coloured halo: drinks blue, food green, weapons red, gear orange, rides yellow, robots purple, events gold. Their items glow softly in the same colour.\n- Machines make 4 times as much per charge set.\n- EVENT BETS: the first time you open an event, bet 100, 250 or 500 gems (or not). Finish every reward tier and win 5 times your bet.\n- Every event has enough tasks and orders to finish its whole reward track: seasonal events keep handing out bonus tasks until the last tier.\n- Side trips can be called home early with gems, cheaper the closer they are to coming back.\n- Animations no longer all peak at the same moment.",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.15.ipa",
-      "size": 61797887,
+      "version": "0.2.16",
+      "buildVersion": "0.2.16",
+      "date": "2026-12-16T21:47:34+00:00",
+      "localizedDescription": "- Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.16.ipa",
+      "size": 61802347,
       "minOSVersion": "14.0"
     }
   ],
