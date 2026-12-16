@@ -8,22 +8,22 @@
   "category": "games",
   "screenshots": [
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=ace4739ee3",
       "width": 1080,
       "height": 2336
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=90c13d3283",
       "width": 1080,
       "height": 2336
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=28c215a7bb",
       "width": 1080,
       "height": 2336
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=49b701a75f",
       "width": 1080,
       "height": 2336
     }
@@ -32,7 +32,7 @@
     {
       "version": "0.2.16",
       "buildVersion": "0.2.16",
-      "date": "2026-12-16T21:47:34+00:00",
+      "date": "2026-12-16T22:30:50+00:00",
       "localizedDescription": "- Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.",
       "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.16.ipa",
       "size": 61802347,
