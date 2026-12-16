@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.11",
-      "buildVersion": "0.2.11",
-      "date": "2026-12-16T02:49:30+00:00",
-      "localizedDescription": "- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.\n- The i on an event item opens its event page.\n- Messages no longer slip out of their box.",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.11.ipa",
-      "size": 58220350,
+      "version": "0.2.12",
+      "buildVersion": "0.2.12",
+      "date": "2026-12-16T02:56:58+00:00",
+      "localizedDescription": "- Storage grows with every slot you buy.\n- Organize storage: drag items to rearrange, or sort by NAME, TYPE or RARITY, ascending or descending. A tap still puts an item back on the board.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.12.ipa",
+      "size": 58224358,
       "minOSVersion": "14.0"
     }
   ],
