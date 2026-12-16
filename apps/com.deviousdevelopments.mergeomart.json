@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.10",
-      "buildVersion": "0.2.10",
-      "date": "2026-12-16T02:14:31+00:00",
-      "localizedDescription": "- Machines recharge a set of charges every 60 seconds at every level. Event machines keep their 10 minutes.\n- Double bubbles have a DECLINE button (in the item panel and the bubble pop-up). Declined or timed-out bubbles turn into one coin on the board.\n- Double bubbles turn up a little more often.",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.10.ipa",
-      "size": 58215724,
+      "version": "0.2.11",
+      "buildVersion": "0.2.11",
+      "date": "2026-12-16T02:49:30+00:00",
+      "localizedDescription": "- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.\n- The i on an event item opens its event page.\n- Messages no longer slip out of their box.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.11.ipa",
+      "size": 58220350,
       "minOSVersion": "14.0"
     }
   ],
