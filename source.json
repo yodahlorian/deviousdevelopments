@@ -523,12 +523,12 @@
       ],
       "versions": [
         {
-          "version": "0.2.12",
-          "buildVersion": "0.2.12",
-          "date": "2026-12-16T02:56:58+00:00",
-          "localizedDescription": "- Storage grows with every slot you buy.\n- Organize storage: drag items to rearrange, or sort by NAME, TYPE or RARITY, ascending or descending. A tap still puts an item back on the board.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.12.ipa",
-          "size": 58224358,
+          "version": "0.2.13",
+          "buildVersion": "0.2.13",
+          "date": "2026-12-16T03:22:59+00:00",
+          "localizedDescription": "- The Jamboree campfire burns with real, flickering fire: on the board, the banner, the camp page and in the Library.\n- SAL's keepsake scout hat is a proper 3D campaign hat.\n- The cheat menu has event cheats: start the sale, stamps, next sale prize, catcher, start or enter the Jamboree, badges, camp points, scout tasks, camp machines, keepsakes, rush orders and the reward spot. Stamps can be spawned too.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.13.ipa",
+          "size": 58234840,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.12",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.12",
-      "caption": "Storage grows with every slot you buy.",
-      "date": "2026-12-16T02:56:58+00:00",
+      "title": "Merge-O-Mart 0.2.13",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.13",
+      "caption": "The Jamboree campfire burns with real, flickering fire: on the board, the banner, the camp page and in the Library.",
+      "date": "2026-12-16T03:22:59+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
