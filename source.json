@@ -501,34 +501,34 @@
       "category": "games",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=ace4739ee3",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=fdb51c04e0",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=90c13d3283",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=d7a1438cd8",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=28c215a7bb",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=c014350341",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=49b701a75f",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=eba18ae851",
           "width": 1080,
           "height": 2336
         }
       ],
       "versions": [
         {
-          "version": "0.2.16",
-          "buildVersion": "0.2.16",
-          "date": "2026-12-16T22:30:50+00:00",
-          "localizedDescription": "- Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.16.ipa",
-          "size": 61802347,
+          "version": "0.2.17",
+          "buildVersion": "0.2.17",
+          "date": "2026-12-16T23:14:27+00:00",
+          "localizedDescription": "- NEW WEEKLY EVENT: DRIVE-IN MOVIE NIGHT with Slick. His Popcorn Cart pops film reels: merge them from a film strip up to a golden premiere ticket, cash them in, climb the prize track. Three weekly events now take turns.\n- NEW SEASONAL EVENT: NEON NEW YEAR (opens Dec 28), two weeks at the party with its own board and energy (confetti). A firework rack and a jukebox (8 levels each), Fireworks and Party chains (10 tiers each), 12 tasks with the cast, a 30-step track, and two keepsakes: a party hat for SAL and a Disco Ball for your main board.\n- Events finished before 0.2.16 now wrap up: a finished weekly event's machine rolls away, a finished season asks END EVENT or PLAY ENDLESS, finished events no longer offer a bet, and a bet placed on an already finished track is refunded.\n- SAL wears his newest hat.\n- The shop's SAL has room for his hats.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.17.ipa",
+          "size": 65221918,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.16",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.16",
-      "caption": "Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need s",
-      "date": "2026-12-16T22:30:50+00:00",
+      "title": "Merge-O-Mart 0.2.17",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.17",
+      "caption": "NEW WEEKLY EVENT: DRIVE-IN MOVIE NIGHT with Slick. His Popcorn Cart pops film reels: merge them from a film strip up to a golden premiere ti",
+      "date": "2026-12-16T23:14:27+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
