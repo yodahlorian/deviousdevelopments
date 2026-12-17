@@ -9,44 +9,44 @@
   "category": "games",
   "screenshots": [
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/01.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/01.jpg?v=a0cb40baf8",
       "width": 1920,
       "height": 1080
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/02.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/02.jpg?v=97eb6e9b5b",
       "width": 1920,
       "height": 1080
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/03.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/03.jpg?v=0430475699",
       "width": 1920,
       "height": 1080
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/04.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/04.jpg?v=3c19b05ac5",
       "width": 1920,
       "height": 1080
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/05.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/05.jpg?v=6cb6b3f8a6",
       "width": 1920,
       "height": 1080
     },
     {
-      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/06.jpg",
+      "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.arcadeous/06.jpg?v=9c035a5099",
       "width": 1920,
       "height": 1080
     }
   ],
   "versions": [
     {
-      "version": "0.11.72.1",
-      "buildVersion": "0.11.72.1",
-      "date": "2026-12-15T15:19:15+00:00",
-      "localizedDescription": "- Customers play again. If two of your machines were clipping into each other, customers could gather in corners and groups and stop playing, and a whole day could earn nothing.\n- Machines can no longer clip into each other. Placement now checks each machine's real shape, so two machines set corner to corner or at different angles can no longer cut into each other. The spot shows red with \"it would clip into ...\".\n- Your save is repaired. The first time you load after this update, any machine already clipping into another is moved to a clear spot. Machines that are only close together stay where they are.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.72.1.ipa",
-      "size": 53395129,
+      "version": "0.11.74.1",
+      "buildVersion": "0.11.74.1",
+      "date": "2026-12-17T21:51:08+00:00",
+      "localizedDescription": "- Hopper always gives you a way across. Diving turtles were meant to surface again, but some rows of them stayed underwater for good, so a river row could come up with nothing on it to jump to. Turtles now dive and come back up, only half of a turtle row ever goes under at once, they blink before they dive, and logs are spaced so one always reaches you within a few seconds. The attract demo plays properly now too.\n- Claim's demo fences off ground again. It used to draw one fence, drive into a corner and sit there. It now claims ground the way a player does.\n- Super Claim: the empty shield means something. When your shield runs out, the hunters now come for you, so waiting on your own ground is no longer free. Each new life starts with a full shield.\n- Chrono Flight and Chrono Flight II keep the pressure on. Enemy planes you outflew used to fall behind for good, so holding one heading left an empty sky. They now come back around ahead of you.\n- Snake waits for you. The snake used to set off the moment the coin dropped and could hit the wall before your hand was on the stick. It now holds still for 2 seconds, or until your first turn.\n- Every cabinet checked. After the Hopper fix I played every screen game in the arcade with an automated test: left alone, mashed with random input, and in its attract demo, looking for losses you cannot avoid, games that never end, things off screen and controls that do nothing. The fixes above are what it found.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.74.1.ipa",
+      "size": 53399309,
       "minOSVersion": "14.0"
     }
   ],
