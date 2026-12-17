@@ -501,34 +501,34 @@
       "category": "games",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=60152bb201",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=0c8d565e23",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=a750a9f453",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=d839ba8645",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=050e9b300f",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=48c9436e31",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=37c8b0c558",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=b6054f1467",
           "width": 1080,
           "height": 2336
         }
       ],
       "versions": [
         {
-          "version": "0.2.18",
-          "buildVersion": "0.2.18",
-          "date": "2026-12-17T02:36:39+00:00",
-          "localizedDescription": "- NEW WEEKLY EVENT: ROBOT RODEO with Sparks. His Wind-up Corral sends tin robots trotting: merge wind-ups from a key up to a golden bronco bot, cash them in, climb the prize track. Four weekly events now take turns.\n- NEW SEASONAL EVENT: SWEETHEART SATELLITE (opens Feb 7), two weeks in the Love Shack with its own board and energy (hearts). A card press and a chocolate pot (8 levels each), Valentines and Chocolates chains (10 tiers each), 12 tasks with the cast, a 30-step track, and two keepsakes: a bow tie for SAL and a Love-o-meter for your main board.\n- SAL wears his newest neck piece as well as his newest hat.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.18.ipa",
-          "size": 68832168,
+          "version": "0.2.19",
+          "buildVersion": "0.2.19",
+          "date": "2026-12-17T04:04:45+00:00",
+          "localizedDescription": "- NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens up to a Ninefold treasure. Five weekly events now take turns.\n- NEW SEASONAL EVENT: HYDROPONIC BLOOM (opens Apr 1), two weeks in the greenhouse with its own board and energy (water drops). A grow tank and a sprinkler cart (8 levels each), Flowers and Veg chains (10 tiers each), 12 tasks with the cast, and a flower pot for SAL's head.\n- ONE KEEPSAKE MACHINE: no more one-off bonus machines. Every seasonal event now gives a rank-1 copy of the Keepsake Machine; merge copies to rank it up (badge press, cocoa fountain, disco ball, love-o-meter, greenhouse). Higher ranks bank more and give better rewards. Any old bonus machines you have become rank-1 copies.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.19.ipa",
+          "size": 73393110,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.18",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.18",
-      "caption": "NEW WEEKLY EVENT: ROBOT RODEO with Sparks. His Wind-up Corral sends tin robots trotting: merge wind-ups from a key up to a golden bronco bot",
-      "date": "2026-12-17T02:36:39+00:00",
+      "title": "Merge-O-Mart 0.2.19",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.19",
+      "caption": "NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens",
+      "date": "2026-12-17T04:04:45+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
