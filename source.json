@@ -501,34 +501,34 @@
       "category": "games",
       "screenshots": [
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=0c8d565e23",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/01.jpg?v=2a3a84c997",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=d839ba8645",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/02.jpg?v=08debd57a9",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=48c9436e31",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/03.jpg?v=3ca9e81870",
           "width": 1080,
           "height": 2336
         },
         {
-          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=b6054f1467",
+          "imageURL": "https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/screens/com.deviousdevelopments.mergeomart/04.jpg?v=f97b0ffc2b",
           "width": 1080,
           "height": 2336
         }
       ],
       "versions": [
         {
-          "version": "0.2.19",
-          "buildVersion": "0.2.19",
-          "date": "2026-12-17T04:04:45+00:00",
-          "localizedDescription": "- NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens up to a Ninefold treasure. Five weekly events now take turns.\n- NEW SEASONAL EVENT: HYDROPONIC BLOOM (opens Apr 1), two weeks in the greenhouse with its own board and energy (water drops). A grow tank and a sprinkler cart (8 levels each), Flowers and Veg chains (10 tiers each), 12 tasks with the cast, and a flower pot for SAL's head.\n- ONE KEEPSAKE MACHINE: no more one-off bonus machines. Every seasonal event now gives a rank-1 copy of the Keepsake Machine; merge copies to rank it up (badge press, cocoa fountain, disco ball, love-o-meter, greenhouse). Higher ranks bank more and give better rewards. Any old bonus machines you have become rank-1 copies.",
-          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.19.ipa",
-          "size": 73393110,
+          "version": "0.2.20",
+          "buildVersion": "0.2.20",
+          "date": "2026-12-17T04:46:51+00:00",
+          "localizedDescription": "- NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. Six weekly events now take turns.\n- NEW SEASONAL EVENT: MISS GALAXY PAGEANT (opens May 15), two weeks at the pageant with its own board and energy (applause). A sash press and a spotlight stage (8 levels each), Sashes and Crowns chains (10 tiers each), 12 tasks with the contestants and the cast, and a tiara for SAL.\n- KEEPSAKE MACHINE RANK 6: the Spotlight. Merge two rank-5 keepsake machines to reach it.",
+          "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.20.ipa",
+          "size": 77118875,
           "minOSVersion": "14.0"
         }
       ],
@@ -581,10 +581,10 @@
       "appID": "com.deviousdevelopments.killer2s"
     },
     {
-      "title": "Merge-O-Mart 0.2.19",
-      "identifier": "com.deviousdevelopments.mergeomart-0.2.19",
-      "caption": "NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens",
-      "date": "2026-12-17T04:04:45+00:00",
+      "title": "Merge-O-Mart 0.2.20",
+      "identifier": "com.deviousdevelopments.mergeomart-0.2.20",
+      "caption": "NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. ",
+      "date": "2026-12-17T04:46:51+00:00",
       "tintColor": "#2BA6A0",
       "notify": false,
       "appID": "com.deviousdevelopments.mergeomart"
