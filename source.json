@@ -57,12 +57,12 @@
       ],
       "versions": [
         {
-          "version": "0.11.76.1",
-          "buildVersion": "0.11.76.1",
-          "date": "2026-12-19T00:01:53+00:00",
-          "localizedDescription": "- Bays for every part. The bench is rebuilt around the parts you actually repair: docks the power supplies plug into, mats the game boards lie on, clamps for coin mechs, and cradles for picture tubes on two shelves underneath.\n- Upgrades add a bay of every kind. You start with one bay of each. Each bench upgrade (money, the prize shelf, level 8) now adds one more bay of every kind, up to four of each, instead of a single extra slot.\n- See the work. A part on the bench sits in its own bay with a lamp beside it: amber while it is being worked on, green when it is ready to collect. A full set of power supply docks no longer stops a board going on its mat.\n- A proper test setup. A bench meter with red and black test leads lives on the shelf above the mats.\n- Easier to use. Look at any part of the bench to open its menu.\n- Watch your stock grow. New racking with four decks per bay, and a sign over every bay that shows what is stocked and how much. Parts fill the bottom deck first, front row first, so you can see a delivery go onto the shelf.\n- Stored the way a real stockroom keeps them. Picture tubes stand face out on a stepped rack (16 per bay, up from 3), game boards stand in card racks (40, up from 6), and power supplies (104) and coin mechs (48) stand in neat rows.\n- A desk someone works at. The computer is rebuilt in period detail: a CRT monitor with a rounded bezel and our logo drifting round the screen as a screensaver, a full keyboard, a ball mouse, a desk phone with a coiled cord, a tower with its drives and lights, a desk lamp, and every cable running to the back of the computer. Someone has left their coffee and a few tokens on the desk.\n- Technicians work like technicians. They check a fault again before fixing it, keep the parts they pull instead of binning them, and never fit a part that is dead.\n- Technicians use the workbench. They collect finished bench jobs, pull dead parts for a rebuild when you allow it, and swap out and service worn parts below your threshold, but only when you have a healthier spare on the shelf.\n- No more stuck queues. A job a technician cannot finish is set aside instead of blocking everything behind it, and staff messages go to the day log instead of popping up over your game.\n- Cars. Five period cars now park on the street: a sedan, a wood-panelled station wagon, a hatchback, a minivan and a pickup, each built from photos of the real thing.\n- Phone booths, hydrants and posters. Two kinds of phone booth, a classic and a glass one, plus hydrants, and cinema posters either side of the ticket booth.\n- New faces. 15 new hair styles, baseball caps (some worn backwards), beanies, glasses, sunglasses, headphones, jackets and two-tone outfits, beards, moustaches and goatees, and teenagers in the crowd. The people already in your arcade keep the faces they had.\n- Clothes move with people. Jackets and trousers now bend with the body when someone leans in to pay or sits down.\n- Keyboard rebinding. Settings > Keyboard lets you rebind walking, sprint, crouch, use, the play button, rotate, build, the day log and hide HUD. A change swaps the two keys so nothing is ever left unbound, and the on-screen prompts follow your keys.\n- Game speed. Choose 0.5x, 1x, 2x or 4x in Settings > Game. 2x is the pace the game has always run at; a full day takes 72, 36, 18 or 9 minutes.\n- Your currency. Pick your region in Settings > Game, or type your own symbol and choose where it sits. Money is written the way your region writes it, and prices are scaled so a game costs what a play cost there. Switching never touches your save.\n- Tidier tabs. Settings now has five tabs: Sound, Display, Controller, Keyboard and Game.",
-          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.76.1.ipa",
-          "size": 58452668,
+          "version": "0.11.77.1",
+          "buildVersion": "0.11.77.1",
+          "date": "2026-12-19T01:29:32+00:00",
+          "localizedDescription": "- Music is half as loud. The music now sits under the effects instead of over them.\n- Cabinet colourways are right. A colourway now sets the cabinet's main colour, so emerald is green, not brown.\n- Cocktail cabinets stay out of the wall. They no longer sink into the wall behind them.\n- The sun is in the sky. You can now see the sun during the day.\n- Coins, not quarters. Outside the US and Canada the game says coins instead of quarters.\n- Neon changes straight away. Neon colours you pick on the computer now change the sign at once.\n- No more glare. Cabinet lights no longer glare on customers' faces.\n- Readable diagnostics. The parts diagnostics panel widens so every line can be read.\n- Safer binning. The bin can no longer be reached through the back-room wall, and binning a part that still has life left asks you to hold the click to confirm.\n- Move mode. Press M, click a cabinet to pick it up, and press Esc to put it back where it was.\n- Customers line up properly. They step right onto their spot and face the machine before they play, and no longer stand inside each other.\n- A better first repair. In the tutorial the used cabinet now comes before the repair lesson. The first one is free, and it is a wreck: a dead power supply and every other part nearly worn out. A new step rebuilds a part at the workbench, which stays locked until then. The app is now called Used Cabinets.",
+          "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.77.1.ipa",
+          "size": 58458883,
           "minOSVersion": "14.0"
         }
       ],
@@ -545,10 +545,10 @@
   ],
   "news": [
     {
-      "title": "Arcadeous 0.11.76.1",
-      "identifier": "com.deviousdevelopments.arcadeous-0.11.76.1",
-      "caption": "Bays for every part. The bench is rebuilt around the parts you actually repair: docks the power supplies plug into, mats the game boards lie",
-      "date": "2026-12-19T00:01:53+00:00",
+      "title": "Arcadeous 0.11.77.1",
+      "identifier": "com.deviousdevelopments.arcadeous-0.11.77.1",
+      "caption": "Music is half as loud. The music now sits under the effects instead of over them.",
+      "date": "2026-12-19T01:29:32+00:00",
       "tintColor": "#38C8FF",
       "notify": false,
       "appID": "com.deviousdevelopments.arcadeous"
