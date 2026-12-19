@@ -41,12 +41,12 @@
   ],
   "versions": [
     {
-      "version": "0.11.77.1",
-      "buildVersion": "0.11.77.1",
-      "date": "2026-12-19T01:29:32+00:00",
-      "localizedDescription": "- Music is half as loud. The music now sits under the effects instead of over them.\n- Cabinet colourways are right. A colourway now sets the cabinet's main colour, so emerald is green, not brown.\n- Cocktail cabinets stay out of the wall. They no longer sink into the wall behind them.\n- The sun is in the sky. You can now see the sun during the day.\n- Coins, not quarters. Outside the US and Canada the game says coins instead of quarters.\n- Neon changes straight away. Neon colours you pick on the computer now change the sign at once.\n- No more glare. Cabinet lights no longer glare on customers' faces.\n- Readable diagnostics. The parts diagnostics panel widens so every line can be read.\n- Safer binning. The bin can no longer be reached through the back-room wall, and binning a part that still has life left asks you to hold the click to confirm.\n- Move mode. Press M, click a cabinet to pick it up, and press Esc to put it back where it was.\n- Customers line up properly. They step right onto their spot and face the machine before they play, and no longer stand inside each other.\n- A better first repair. In the tutorial the used cabinet now comes before the repair lesson. The first one is free, and it is a wreck: a dead power supply and every other part nearly worn out. A new step rebuilds a part at the workbench, which stays locked until then. The app is now called Used Cabinets.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.77.1.ipa",
-      "size": 58458883,
+      "version": "0.11.79.1",
+      "buildVersion": "0.11.79.1",
+      "date": "2026-12-19T15:18:01+00:00",
+      "localizedDescription": "- The free used cabinet arrives. In the tutorial, taking the free used cabinet gave you its licence but no cabinet. It now arrives in its crate like any other, and if you were stuck on that step, taking it again works.\n- Customers stop reaching across the room. A customer who wanted another go but had run out of coins walked to the change machine still holding the last game's controls, arms out toward it. They now let go of the game before they walk away.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.11.79.1.ipa",
+      "size": 58463267,
       "minOSVersion": "14.0"
     }
   ],
