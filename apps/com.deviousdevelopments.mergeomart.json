@@ -30,12 +30,12 @@
   ],
   "versions": [
     {
-      "version": "0.2.22",
-      "buildVersion": "0.2.22",
-      "date": "2026-12-17T06:23:02+00:00",
-      "localizedDescription": "- FIVE NEW WEEKLY EVENTS: LUNAR BAKE-OFF (Gloria's Moon Oven, pies up to the golden spoon), THE SCIENCE FAIR (Volta and Quill's Lab Bench, beakers up to the blue ribbon), RADIO QUIZ NIGHT (SAL's Quiz Radio, question cards up to the golden mic), ROBO-PET SHOW (Penny's Pet Dryer, robo-pets up to the golden pup) and ROCKET DERBY (Dash's Launch Pad, checkered flags up to the derby cup). Twelve weekly events now take turns.\n- NEW SEASONAL EVENT: MARTIAN HARVEST FESTIVAL (opens Oct 17), two weeks at the festival with its own board and energy (candy corn). A pumpkin patch and a candy cauldron (8 levels each), Pumpkins and Treats chains (10 tiers each), 12 tasks with the cast, and a witch hat for SAL. That completes the calendar: eight seasons a year.\n- KEEPSAKE MACHINE RANK 8: the Cider Press. Merge two rank-7 keepsake machines to reach it.\n- Library: every new event, chain and machine is listed.",
-      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.22.ipa",
-      "size": 84525072,
+      "version": "0.2.23",
+      "buildVersion": "0.2.23",
+      "date": "2026-12-23T03:10:30+00:00",
+      "localizedDescription": "- FIX: event items could be put in Storage from the event board, and Storage only ever empties onto the main board, so they got stuck. The Store button is gone on the event board, and any event items already stuck in Storage or on the main board go back to the event board (or turn into coins if that event is over).\n- Family colours are now a glowing border around the square instead of a halo behind the item. Machines glow strong, their items softer.\n- Every family's art is recoloured in its family colour, machines and items alike: drinks blue, food green, weapons red, gear orange, rides yellow, robots purple. You can tell a family at a glance.\n- Atomic Boosters and Atom Splitters stack: drop one on another of the same kind and they share one square (the square shows how many). Each use spends one.",
+      "downloadURL": "https://github.com/yodahlorian/merge-o-mart-beta/releases/download/beta/MergeOMart-0.2.23.ipa",
+      "size": 83709803,
       "minOSVersion": "14.0"
     }
   ],
