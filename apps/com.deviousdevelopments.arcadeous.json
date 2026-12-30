@@ -51,12 +51,12 @@
   ],
   "versions": [
     {
-      "version": "0.12.1.1",
-      "buildVersion": "0.12.1.1",
-      "date": "2026-12-30T19:45:13+00:00",
-      "localizedDescription": "Insert Person to Continue\n\n### New\n- Everybody in town is a real person now. New faces, hair, clothes and walks, nobody the same twice. They pay, play, throw, roll, dance and drive with their own hands.\n- Zach runs his shop. He's behind the counter while you're open and at his bench after closing. Some days he visits you instead.\n- Pick who you hire. Woman or man, then hit Random until you like them. That's who shows up for work.\n- People come out of the shops. Your customers walk out of the diner, the pizza place, the barber and every other open shop on the block, use the crosswalk, and head back into a shop when they're done.\n- Real lines. However many people need change, they line up in rows next to the machine and stay out of your doorway. Same thing at the prize counter.\n- Packed means packed. Your arcade only holds so many people, and every machine you add makes room for more. The end of day receipt tells you how many it was too packed for.\n- Your building starts worn out. Peeling paint, dirty windows, dead neon. That's what the old owner left you.\n- Repair the storefront. It's the new last task of the first week, and it opens the Storefront program right then. It isn't a level 5 unlock anymore.\n\n### Changed\n- Closing time. Everybody walks out at closing, and you can shut the doors once the last one is outside. They hurry home so the street is clear for the next day.\n- Opening time. The first customers are already on their way when you flip the sign.\n- A new game takes in a little less until the front is repaired. After that, more people come in.\n- If you finished the first week already, nothing changes for your shop.\n\n### Fixed\n- Chomp Man: a long stutter can't throw him off the board anymore.\n- Tornado Twist: customers no longer line up on the wrong side of it.\n- Rescue Grid: one coin door instead of two.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.1.1.ipa",
-      "size": 633882567,
+      "version": "0.12.2.1",
+      "buildVersion": "0.12.2.1",
+      "date": "2026-12-30T23:50:38+00:00",
+      "localizedDescription": "### Fixed\n- Customers falling through the floor. The first few people through the door each morning could sink into the floor and disappear. They stay on their feet now.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.2.1.ipa",
+      "size": 633877871,
       "minOSVersion": "14.0"
     }
   ],
