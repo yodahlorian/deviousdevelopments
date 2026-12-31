@@ -51,12 +51,12 @@
   ],
   "versions": [
     {
-      "version": "0.12.2.1",
-      "buildVersion": "0.12.2.1",
-      "date": "2026-12-30T23:50:38+00:00",
-      "localizedDescription": "### Fixed\n- Customers falling through the floor. The first few people through the door each morning could sink into the floor and disappear. They stay on their feet now.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.2.1.ipa",
-      "size": 633877871,
+      "version": "0.12.3.1",
+      "buildVersion": "0.12.3.1",
+      "date": "2026-12-31T15:40:10+00:00",
+      "localizedDescription": "Weather or Not, We're Open\n\n### New\n- Weather. Clouds, rain, storms with thunder, and snow in winter. You see it and hear it from inside the shop too.\n- Umbrellas and winter coats. People dress for the day they're having.\n- You can watch your employees work. They empty the coin box, fill the change machine, carry deliveries in and unpack them, clean out The Claw and order at the desk. Every job has its own motions and sounds.\n- Repairs go over the bench. An employee takes the bad part out, carries it to the bench, then brings the good one back and fits it.\n- Machine colours. Every machine now comes in colours. Pick one as you place it, and it keeps that colour while you play.\n\n### Changed\n- Swapping a part takes an employee longer than before, because now they really do it. Somebody new needs about 80 seconds.\n- After a game the machine shows its high scores, with your new one blinking.\n- People are lit by the room they're standing in.\n\n### Fixed\n- High scores. Your best score is always on the machine's table now, with the place it really has.\n- Stepping away counts. Walk off in the middle of a game and the score you had goes on the table.\n- Paid and never played. Somebody who took too long to reach a machine once could pay for the next few games and walk off without playing them.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.3.1.ipa",
+      "size": 634652917,
       "minOSVersion": "14.0"
     }
   ],
