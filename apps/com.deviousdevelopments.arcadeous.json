@@ -51,12 +51,12 @@
   ],
   "versions": [
     {
-      "version": "0.12.3.1",
-      "buildVersion": "0.12.3.1",
-      "date": "2026-12-31T15:40:10+00:00",
-      "localizedDescription": "Weather or Not, We're Open\n\n### New\n- Weather. Clouds, rain, storms with thunder, and snow in winter. You see it and hear it from inside the shop too.\n- Umbrellas and winter coats. People dress for the day they're having.\n- You can watch your employees work. They empty the coin box, fill the change machine, carry deliveries in and unpack them, clean out The Claw and order at the desk. Every job has its own motions and sounds.\n- Repairs go over the bench. An employee takes the bad part out, carries it to the bench, then brings the good one back and fits it.\n- Machine colours. Every machine now comes in colours. Pick one as you place it, and it keeps that colour while you play.\n\n### Changed\n- Swapping a part takes an employee longer than before, because now they really do it. Somebody new needs about 80 seconds.\n- After a game the machine shows its high scores, with your new one blinking.\n- People are lit by the room they're standing in.\n\n### Fixed\n- High scores. Your best score is always on the machine's table now, with the place it really has.\n- Stepping away counts. Walk off in the middle of a game and the score you had goes on the table.\n- Paid and never played. Somebody who took too long to reach a machine once could pay for the next few games and walk off without playing them.",
-      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.3.1.ipa",
-      "size": 634652917,
+      "version": "0.12.6.1",
+      "buildVersion": "0.12.6.1",
+      "date": "2027-01-02T20:16:23+00:00",
+      "localizedDescription": "Standing Room Only (and everything from Game Recognize Game)\n\n### New\n- Your own tablet. Tap TABLET once the first week's tasks are done. Every machine is on one list with its parts, its price, its play length and how long its line can get.\n- Repairs in your order. Flag parts from the tablet, or let them flag themselves when they wear down. Your employees work through the list the way you sorted it.\n- Move your floor from above. The Layout tab shows your whole arcade. Drag a machine, see where its line will stand, change its colour or put it in storage.\n- The stores have people working in them, in their own store's shirt, and a few people walk the street before you open.\n- A load screen that talks to you. It tells you what it's building and how far along it is.\n- Go a lot deeper. You can keep pushing the back wall out, way past where it used to stop.\n- 47 games caught up with their cabinets. New look, new sounds, and a lot of them play differently.\n- Rhythm Pad has music. Three songs, easy to hard.\n- King Zavarell visits. A masked wrestler is the new celebrity.\n\n### Changed\n- The high score tables are yours. Only your scores go on them, and the top score can be beaten.\n- Repairing the whole storefront costs more, because there is more of it to wear out now.\n\n### Fixed\n- Machines through the front wall. A long one like Alley Roller could be placed half into the street, and then you couldn't get to it. Load your save and it's back inside.\n- Frozen screens. Backing out of placing a machine could stop the screens on some of your others.\n- Change machines are solid. No more walking through them.\n- Cars have a shadow under them, and the chrome doesn't flash in your face anymore.",
+      "downloadURL": "https://github.com/yodahlorian/arcadeous-beta/releases/download/beta/Arcadeous-0.12.6.1.ipa",
+      "size": 640881446,
       "minOSVersion": "14.0"
     }
   ],
